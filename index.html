@@ -569,7 +569,7 @@ const RAID={home:600,prep:[25,32,32],gap:5,wood:[100,90,110],killWood:3,heal:.6,
 const WISH=[{n:'全員の攻撃 +12%'},{n:'全員の足 +6%'},{n:'全員に資材 +50'},{n:'家を大きく修理 +180'}];
 const wallPts=b=>[-1.25,0,1.25].map(o=>[b.x+Math.cos(b.a)*o,b.z-Math.sin(b.a)*o]);
 const buildSpot=p=>({x:p.x+Math.sin(p.aim)*RAID.buildD,z:p.z+Math.cos(p.aim)*RAID.buildD});
-const canBuild=(x,z,B)=>!blocked(x,z,.9)&&Math.hypot(x-MAP.houses[HOME].dx,z-MAP.houses[HOME].dz)>2.6&&!B.some(b=>Math.hypot(b[0]-x,b[1]-z)<1.9);
+const canBuild=(x,z,B)=>!blocked(x,z,.9)&&Math.hypot(x-MAP.houses[HOME].dx,z-MAP.houses[HOME].dz)>2.6&&!B.some(b=>Math.hypot(b[0]-x,b[1]-z)<1.5);
 class Raid extends Sim{
   constructor(roster){
     super(roster,999);this.raid=true;this.tg=HOME;this.n=roster.length;this.M=[];this.B=[];this.R=[];this.home=RAID.home;this.kid=0;this.kidT=0;this.phase=0;this.turn=0;this.queue=[];this.spT=0;this.homeEv=0;this.win=false;this.atk=1;this.spd=1;this.wish=null;this.wishes=0;

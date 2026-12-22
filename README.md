@@ -2,7 +2,7 @@
 
 プレゼントが「武器」にも「配達すれば点になる荷物」にもなる、2〜4人用の3Dアリーナ。1試合4分。
 
-**遊ぶ → https://ryoryoryo928p-ui.github.io/santa-present-battle/**　（build 2026-12-23a）
+**遊ぶ → https://ryoryoryo928p-ui.github.io/santa-present-battle/**　（build 2026-12-23b）
 
 ## 遊び方
 
@@ -33,7 +33,7 @@
 - ビルド不要。`index.html` に全部入り、ライブラリは `lib/` に同梱（Three.js r188、PeerJS 1.5.5。どちらも MIT License）
 - ホストのブラウザが正としてHP・プレゼント・スコア・タイマーを計算し、20Hzで状態を配る。参加者は入力だけを送る
 - 部屋の接続には PeerJS の公開サーバーを使う（ゲームのデータはブラウザ間で直接やりとり）
-- バランスの数値は `index.html` 冒頭の `CFG` と `W` にまとまっている
+- バランスの数値は `index.html` 冒頭の `CFG` と `W` にまとまっている（BOTの強さは `CFG.bot`）
 
 ### URLの追加指定
 
